@@ -17,10 +17,12 @@
       <div class="top-bar">
         <div class="logo">
           <a href="log">MY PORTFOLIO</div>
-        <ul>
-          <li><a href="#">HOME</a></li>
-          <li><a href="#"> ABOUT</a></li>
-          <li><a href="#">CONTACT US</a></li>
+          
+
+        <ul class="nav-links">
+          <li><a href="home.html" target="_blank" title="home page">HOME</a></li>
+          <li><a href="about.html"> ABOUT</a></li>
+          <li><a href="contact.html">CONTACT US</a></li>
         </ul>
         <span id="menu">&#9776;</span>
       </div>
@@ -37,5 +39,13 @@
         <p>BSINT STUDENT</p>
       </div>
     </div>
+    <script>
+  const menu = document.getElementById("menu");
+  const navLinks = document.querySelector(".nav-links");
+
+  menu.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+  });
+</script>
   </body>
 </html>
