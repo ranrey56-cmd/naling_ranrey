@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Page</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Just+Me+Again+Down+Here&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="home.css" />
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="grid-container">
+      <div class="top-bar">
+        <div class="logo">
+          <a href="index.html">MY PORTFOLIO</div>
+        <ul class="nav-links">
+          <li><a href="home.html">HOME</a></li>
+          <li><a href="about.html"> ABOUT</a></li>
+          <li><a href="contact.html">CONTACT US</a></li>
+        </ul>
+        <span id="menu">&#9776;</span>
+      </div>
+
+      <!-- Main Section -->
+      <div class="container">
+        <div class="profile-pic">
+          <img src="profile.png" alt="My picture" />
+        </div>
+      </div>
+      <div class="intro">
+         <h2>HI I'M</h2>
+        <h2>RAN REY NALING</h2>
+        <h3>Aspiring IT student skilled in building websites and applications.
+             Learning full-stack development and creating practical projects to solve real-world problems.</h3>
+      </div>
+    </div>
+    <script>
+  const menu = document.getElementById("menu");
+  const navLinks = document.querySelector(".nav-links");
+
+  menu.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+  });
+</script>
+  </body>
+</html>

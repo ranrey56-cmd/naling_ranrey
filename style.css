@@ -142,7 +142,7 @@ p {
   }
 }
 
-@media screen and (max-width: 700px) {
+@media screen and (max-width: 810px) {
   body {
     background: linear-gradient(to right, gray, blue);
     background-repeat: no-repeat;
@@ -226,4 +226,35 @@ p {
     padding: 0;
     line-height: 1;
   }
+}
+/* Mobile Menu Toggle */
+.nav-links {
+  transition: all 0.3s ease-in-out;
+}
+
+.nav-links.show {
+  display: flex !important;
+  flex-direction: column;
+  background-color: rgba(50, 50, 50, 0.95);
+  position: absolute;
+  top: 90px;
+  right: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  gap: 10px;
+  z-index: 1000;
+}
+
+.nav-links.show a {
+  font-size: 25px;
+  color: white;
+}
+/* Make links show a pointer when hovered */
+.nav-links li a {
+  cursor: pointer;
+}
+
+/* Make the hamburger icon (menu) show a pointer too */
+#menu {
+  cursor: pointer;
 }
